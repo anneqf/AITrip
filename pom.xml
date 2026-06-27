@@ -47,12 +47,7 @@
             <groupId>org.springframework.ai</groupId>
             <artifactId>spring-ai-markdown-document-reader</artifactId>
         </dependency>
-        <!-- Milvus 向量存储 -->
-        <dependency>
-            <groupId>org.springframework.ai</groupId>
-            <artifactId>spring-ai-milvus-store-spring-boot-starter</artifactId>
-            <version>${spring-ai.version}</version>
-        </dependency>
+
 
 <!--        redis向量数据库-->
         <dependency>
